@@ -1,0 +1,269 @@
+/* ===============================
+   GOOGLE FONT
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===============================
+   RESET
+================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    list-style:none;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    font-size:62.5%;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ===============================
+   REUSABLE STYLES
+================================= */
+
+section{
+    min-height:100vh;
+    padding:10rem 9% 3rem;
+}
+
+.heading{
+    text-align:center;
+    font-size:4rem;
+    margin-bottom:5rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:1.2rem 3rem;
+    border-radius:50px;
+    background:#00bcd4;
+    color:#fff;
+    font-size:1.6rem;
+    font-weight:600;
+    transition:.4s;
+    margin-top:2rem;
+}
+
+.btn:hover{
+    background:#0284c7;
+    transform:translateY(-5px);
+}
+
+.btn2{
+    background:transparent;
+    border:2px solid #00bcd4;
+    margin-left:15px;
+}
+
+.btn2:hover{
+    background:#00bcd4;
+}
+
+/* ===============================
+   HEADER
+================================= */
+
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:2rem 9%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#111827;
+    z-index:1000;
+}
+
+.logo{
+    font-size:2.8rem;
+    font-weight:700;
+    color:#00bcd4;
+}
+
+.navbar{
+    display:flex;
+    gap:3rem;
+}
+
+.navbar a{
+    color:#fff;
+    font-size:1.7rem;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:#00bcd4;
+}
+
+#menu-icon{
+    display:none;
+    font-size:3.5rem;
+    cursor:pointer;
+}
+
+/* ===============================
+   HERO SECTION
+================================= */
+
+.home{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:5rem;
+}
+
+.home-content{
+    flex:1;
+}
+
+.home-content h3{
+    font-size:2.8rem;
+    color:#00bcd4;
+}
+
+.home-content h1{
+    font-size:6rem;
+    margin:1rem 0;
+}
+
+.home-content h2{
+    font-size:3rem;
+    color:#38bdf8;
+    margin-bottom:2rem;
+}
+
+.home-content p{
+    font-size:1.8rem;
+    line-height:1.8;
+    max-width:600px;
+}
+
+.hero-buttons{
+    margin-top:3rem;
+}
+
+.home-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.home-image img{
+    width:380px;
+    height:380px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid #00bcd4;
+    box-shadow:0 0 40px rgba(0,188,212,.5);
+}
+
+/* ===============================
+   ABOUT
+================================= */
+
+.about{
+    display:flex;
+    align-items:center;
+    gap:6rem;
+}
+
+.about-image img{
+    width:350px;
+    border-radius:20px;
+}
+
+.about-content h2{
+    font-size:4rem;
+    margin-bottom:1rem;
+}
+
+.about-content h3{
+    font-size:2.4rem;
+    color:#00bcd4;
+    margin-bottom:2rem;
+}
+
+.about-content p{
+    font-size:1.7rem;
+    line-height:1.8;
+}
+
+/* ===============================
+   PROJECTS
+================================= */
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:3rem;
+}
+
+.project-card{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-info{
+    padding:2rem;
+}
+
+.project-info h3{
+    font-size:2.2rem;
+}
+
+.project-info p{
+    font-size:1.6rem;
+    margin:1rem 0;
+}
+
+.tools{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:2rem;
+}
+
+.tools span{
+    background:#00bcd4;
+    padding:.6rem 1.5rem;
+    border-radius:20px;
+    font-size:1.4rem;
+}
+
+.project-btn{
+    display:inline-block;
+    background:#00bcd4;
+    color:white;
+    padding:1rem 2rem;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.project-btn:hover{
+    background:#0284c7;
+}
